@@ -1,5 +1,7 @@
 # ChessFischer
 
+**Live:** https://phatletan793-blip.github.io/chessfischer/ - GitHub Pages, nhanh main, thu muc goc. Repo: https://github.com/phatletan793-blip/chessfischer
+
 Website + engine phân tích cờ vua chạy hoàn toàn trong trình duyệt, rebrand từ ChessHv3.
 
 - Landing page điện ảnh: **đúng model scan của Olivia gửi** — Bobby Fischer ngồi sau bàn cờ, tay đan vào nhau, không thêm tay hay bàn cờ dựng tay nào. Ánh sáng studio, parallax chuột, tượng xoay nhẹ.
