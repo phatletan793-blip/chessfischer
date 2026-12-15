@@ -25,6 +25,11 @@ Kỹ thuật:
 - Overlay `.cf-try-layer` phủ lên `.board-stage`; quân của bảng review bị ẩn (`.board-stage.cf-live [id^="chessboard-piece-"]`) vì overlay vẽ lại quân bằng chính SVG của app — nhờ vậy nhìn không lệch một pixel nào.
 - Engine: Worker riêng mở `./engine/torch.js` bằng UCI thuần (`UseDeclarativePositionCommand false` + `position fen …` + `go depth 12`). Chỉ một search chạy tại một thời điểm, request mới thay request cũ; vị trí phải đứng yên 220 ms mới bắt đầu search, nên kéo thanh tua nước không làm panel bị trễ.
 
+## Ảnh trong mục 01
+
+- `assets/fischer.jpg` — Bobby Fischer, 1972, ảnh của Bert Verhoeff cho Anefo, **CC0 / public domain**, lấy từ Wikimedia Commons (`File:Bobby Fischer 1972.jpg`). Ảnh gốc 1455×1983, cắt còn 900×1226 JPEG q0.86 (171 KB).
+- Câu nói kèm theo: “Chess is war over the board. The object is to crush the opponent’s mind.” — Bobby Fischer.
+
 ## Cấu trúc
 
 ```

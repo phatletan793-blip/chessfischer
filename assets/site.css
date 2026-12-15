@@ -636,3 +636,28 @@ section { position: relative; z-index: 2; background: var(--bg); }
   .reveal { opacity: 1; transform: none; transition: none; }
   .marquee-track, .dot, .scroll-cue::before, .mock-graph i { animation: none !important; }
 }
+
+/* 01 - portrait + quote */
+.manifesto-aside { display: flex; flex-direction: column; gap: 1.5rem; }
+.manifesto-figure { margin: 0; max-width: 400px; }
+.manifesto-figure img {
+  display: block; width: 100%; height: auto; aspect-ratio: 900 / 1226; object-fit: cover;
+  border-radius: 14px; border: 1px solid var(--line-soft);
+  filter: grayscale(1) contrast(1.06) brightness(0.9);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+}
+.manifesto-figure figcaption { margin-top: 1.15rem; }
+.manifesto-figure blockquote {
+  margin: 0; font-family: var(--display); font-size: clamp(1.02rem, 1.45vw, 1.3rem);
+  line-height: 1.35; color: var(--ink); font-weight: 500;
+}
+.manifesto-figure blockquote::before {
+  content: ""; display: block; width: 40px; height: 2px; background: var(--gold); margin-bottom: 0.85rem;
+}
+.manifesto-figure cite {
+  display: block; margin-top: 0.65rem; font-style: normal; font-family: var(--body);
+  font-size: 0.74rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold);
+}
+@media (max-width: 760px) {
+  .manifesto-figure { max-width: 300px; }
+}
