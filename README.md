@@ -61,16 +61,16 @@ Hoặc mở `index.html` bằng bất kỳ static server nào (ES module + wasm 
 
 ## Đã đổi so với source gốc
 
-| Mục | Trước | Sau |
-| --- | --- | --- |
-| Tên | ChessHv3 | **ChessFischer** (title, nav, footer, bundle) |
-| Dev | red-eric | **phatletan793-blip** → https://github.com/phatletan793-blip |
-| Logo | 16.png | `assets/logo.png` — đúng artwork cá + vua, đã crop sát viền |
+| Mục | tên |
+| --- | --- |
+| Tên | **ChessFischer** (title, nav, footer, bundle) |
+| Dev | **phatletan793-blip** → https://github.com/phatletan793-blip |
+| Logo | `assets/logo.png` — đúng artwork cá + vua, đã crop sát viền |
 | Ngôn ngữ mặc định | fr | **vi** (thêm bản dịch tiếng Việt đầy đủ 74 khoá) |
-| LocalStorage | `chessh_*` | `chessfischer_*` |
-| Câu nói | — | **“I hate chess.” — Bobby Fischer** (hero, marquee, footer) |
-| Coach | 14 coach chess.com | **+ Coach Fischer** — avatar đúng ảnh chân dung chì `analyze/assets/coach-fisher.png`, mặc định chọn sẵn, chọn được trong panel Coach |
-| Hero | — | nguyên bản model scan Fischer (người + bàn cờ + quân), không thêm geometry nào khác |
+| LocalStorage | `chessfischer_*` |
+| Câu nói | **“I hate chess.” — Bobby Fischer** (hero, marquee, footer) |
+| Coach | **+ Coach Fischer** — avatar đúng ảnh chân dung chì `analyze/assets/coach-fisher.png`, mặc định chọn sẵn, chọn được trong panel Coach |
+| Hero | nguyên bản model scan Fischer (người + bàn cờ + quân), không thêm geometry nào khác |
 
 ## Ghi chú
 
