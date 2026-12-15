@@ -233,7 +233,7 @@ if (canvas) {
     fishPivot.add(eyeRing, eyeRingFar, eye, eyeFar);
 
     // Hovering over the king's crown: a tight circle just above the hair.
-    const FISH_ORBIT = { x: 0.105, y: 2.66, z: -0.085, rx: 0.3, rz: 0.24, speed: 0.5 };
+    const FISH_ORBIT = { x: 0.105, y: 2.66, z: -0.085, rx: 0.24, rz: 0.2, speed: 0.5 };
     let fishYaw = 0;
 
     // The hero is lit from behind; the fish carries its own small key so the
