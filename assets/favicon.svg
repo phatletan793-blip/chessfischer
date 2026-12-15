@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ChessFischer mark: a king and a fish">
+  <defs>
+    <linearGradient id="kingFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a6a92"/>
+      <stop offset="0.55" stop-color="#173c5b"/>
+      <stop offset="1" stop-color="#0d2438"/>
+    </linearGradient>
+    <linearGradient id="fishFill" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#7fe0d2"/>
+      <stop offset="0.45" stop-color="#33a9a2"/>
+      <stop offset="1" stop-color="#146f77"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6dda2"/>
+      <stop offset="0.5" stop-color="#e3b75e"/>
+      <stop offset="1" stop-color="#b8873a"/>
+    </linearGradient>
+    <clipPath id="fishClip">
+      <path d="M-62 -16 C-24 -44 42 -50 82 -26 C104 -12 108 8 92 22 C56 48 -6 44 -44 16 C-58 6 -70 -8 -62 -16 Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="512" height="512" rx="96" fill="#0a1020"/>
+
+  <g stroke="url(#gold)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <g fill="url(#kingFill)">
+      <path d="M186 424 h140 v-24 h-140 z"/>
+      <path d="M203 400 h106 l11 -22 h-128 z"/>
+      <path d="M206 378 h100 v-16 h-100 z"/>
+      <path d="M214 362 h84 l14 -70 h-112 z"/>
+      <path d="M216 292 h80 v-18 h-80 z"/>
+      <path d="M228 274 h56 l10 -56 h-76 z"/>
+      <path d="M214 218 h84 v-20 h-84 z"/>
+      <path d="M232 198 c3 -30 9 -46 24 -64 c15 18 21 34 24 64 z"/>
+      <path d="M247 106 h18 v40 h-18 z" fill="#123049"/>
+      <path d="M233 118 h46 v18 h-46 z" fill="#123049"/>
+    </g>
+    <g fill="none" stroke-width="6" opacity="0.55">
+      <path d="M206 378 h100"/>
+      <path d="M216 292 h80"/>
+      <path d="M214 218 h84"/>
+    </g>
+  </g>
+
+  <g transform="translate(238 322) rotate(-18)">
+    <g stroke="url(#gold)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-62 -16 C-24 -44 42 -50 82 -26 C104 -12 108 8 92 22 C56 48 -6 44 -44 16 C-58 6 -70 -8 -62 -16 Z" fill="url(#fishFill)"/>
+      <path d="M-52 4 L-104 36 L-96 -6 L-118 -28 L-46 -22 Z" fill="url(#fishFill)"/>
+      <path d="M4 -34 L22 -62 L44 -40 Z" fill="url(#fishFill)"/>
+      <path d="M2 34 L18 58 L38 38 Z" fill="url(#fishFill)"/>
+      <path d="M60 -30 C74 -46 92 -46 100 -34" fill="none"/>
+    </g>
+    <g clip-path="url(#fishClip)" stroke="#0a1020" stroke-width="3.4" fill="none" opacity="0.55">
+      <path d="M-16 -34 A26 26 0 0 1 -16 34"/>
+      <path d="M10 -40 A30 30 0 0 1 10 40"/>
+      <path d="M34 -36 A28 28 0 0 1 34 36"/>
+      <path d="M56 -30 A24 24 0 0 1 56 30"/>
+      <path d="M-40 -22 A22 22 0 0 1 -40 30"/>
+    </g>
+    <g clip-path="url(#fishClip)" stroke="#9ff0e4" stroke-width="2.4" fill="none" opacity="0.5">
+      <path d="M-14 -30 A22 22 0 0 1 -14 30"/>
+      <path d="M12 -34 A26 26 0 0 1 12 34"/>
+      <path d="M36 -30 A24 24 0 0 1 36 30"/>
+    </g>
+    <circle cx="78" cy="-16" r="10" fill="#f7f4e8" stroke="#0a1020" stroke-width="3"/>
+    <circle cx="80" cy="-16" r="4.6" fill="#0a1020"/>
+    <path d="M96 6 c10 2 18 -2 22 -10" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

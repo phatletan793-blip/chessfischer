@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ChessFischer — phân tích cờ vua trong trình duyệt</title>
+    <meta name="theme-color" content="#070b14" />
+    <meta
+      name="description"
+      content="ChessFischer: engine phân tích cờ vua chạy hoàn toàn trong trình duyệt. Dán PGN, xem từng nước đi, không upload, không tài khoản. Logo cá + vua, lấy cảm hứng từ Bobby Fischer."
+    />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="apple-touch-icon" href="./assets/favicon.svg" />
+    <meta property="og:title" content="ChessFischer" />
+    <meta property="og:description" content="Engine cờ vua chạy trong trình duyệt. Không upload. Không tài khoản. Chỉ có bàn cờ và sự thật." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./assets/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ChessFischer" />
+    <meta name="twitter:description" content="Engine cờ vua chạy trong trình duyệt. Không upload. Không tài khoản." />
+    <meta name="twitter:image" content="./assets/og.png" />
+    <link rel="preconnect" href="https://api.fontshare.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" />
+    <link rel="stylesheet" href="./assets/site.css" />
+    <script type="module" src="./assets/scene.js"></script>
+  </head>
+  <body>
+    <canvas class="scene" data-scene aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="scene-fallback" aria-hidden="true">
+      <img src="./assets/logo.png" alt="" />
+    </div>
+
+    <a class="skip" href="#main">Bỏ qua điều hướng</a>
+
+    <header class="nav" data-nav>
+      <a class="brand" href="#top" aria-label="ChessFischer — về đầu trang">
+        <img src="./assets/logo.png" alt="" width="40" height="40" />
+        <span class="brand-word">ChessFischer</span>
+      </a>
+      <nav class="nav-links" aria-label="Chính">
+        <a href="#engine">Engine</a>
+        <a href="#analyze">Phân tích</a>
+        <a href="#dev">Dev</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="https://github.com/phatletan793-blip" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn btn-solid" href="./analyze/index.html">Mở bàn cờ</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-art" aria-hidden="true">
+          <span class="hero-art-ring"></span>
+          <img src="./assets/logo.png" alt="" />
+        </div>
+
+        <div class="hero-inner">
+          <p class="eyebrow reveal"><span class="dot"></span> Bobby Fischer · engine cờ vua chạy trong trình duyệt</p>
+          <h1 class="display hero-title">
+            <span class="line reveal">CHESS</span>
+            <span class="line reveal accent">FISCHER</span>
+          </h1>
+          <p class="hero-lead reveal">
+            Một con cá quấn quanh quân vua. Một cái đầu không chịu thua. Dán ván cờ của bạn vào —
+            engine chạy ngay trên máy, không upload, không tài khoản, không ai xem.
+          </p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-solid btn-lg" href="./analyze/index.html">
+              Phân tích ván của tôi
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" /></svg>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="https://github.com/phatletan793-blip" target="_blank" rel="noopener noreferrer">Mã nguồn</a>
+          </div>
+          <dl class="hero-stats reveal">
+            <div><dt>Engine</dt><dd>26&nbsp;MB wasm</dd></div>
+            <div><dt>Dữ liệu gửi đi</dt><dd>0 byte</dd></div>
+            <div><dt>Tài khoản</dt><dd>Không cần</dd></div>
+          </dl>
+        </div>
+
+        <figure class="quote-card reveal">
+          <blockquote>“I hate chess.”</blockquote>
+          <figcaption>Bobby Fischer — người chơi hay nhất, ghét môn cờ nhất</figcaption>
+        </figure>
+
+        <span class="scene-caption" aria-hidden="true">Bobby Fischer · realtime 3D</span>
+
+        <div class="hero-foot">
+          <span class="scroll-cue">cuộn xuống</span>
+          <span class="hero-meta">chessfischer · v3</span>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>I HATE CHESS</span><span class="star">✳</span><span>CHESSFISCHER</span><span class="star">✳</span>
+          <span>I HATE CHESS</span><span class="star">✳</span><span>CHESSFISCHER</span><span class="star">✳</span>
+          <span>I HATE CHESS</span><span class="star">✳</span><span>CHESSFISCHER</span><span class="star">✳</span>
+        </div>
+      </div>
+
+      <section class="manifesto">
+        <div class="shell manifesto-grid">
+          <p class="section-label reveal">01 — Tuyên ngôn</p>
+          <div class="manifesto-copy">
+            <h2 class="display-vn reveal">
+              Hắn ghét cờ.<br />
+              <span class="dim">Vẫn đánh hay nhất.</span>
+            </h2>
+            <p class="reveal">
+              Fischer nói thẳng vào micro rằng ông ghét cờ — rồi bước vào bàn và bóp nghẹt đối thủ bằng
+              những nước đi không ai nghĩ ra. ChessFischer lấy tinh thần đó: không yêu giao diện hào nhoáng,
+              chỉ yêu sự thật trên bàn cờ.
+            </p>
+            <p class="reveal">
+              Toàn bộ engine nằm trong tab của bạn. PGN, FEN, từng biến — đi qua wasm, trả về đánh giá.
+              Không server, không log, không ai biết bạn đang mắc sai lầm ở nước thứ mấy.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="engine" id="engine">
+        <div class="shell">
+          <header class="section-head">
+            <p class="section-label reveal">02 — Cỗ máy</p>
+            <h2 class="display-vn reveal">Chạy trên máy bạn.<br /><span class="dim">Không chạy trên đám mây.</span></h2>
+          </header>
+
+          <div class="cards">
+            <article class="card reveal">
+              <span class="card-num">01</span>
+              <h3>Engine local</h3>
+              <p>torch.js + wasm 26&nbsp;MB nạp một lần, sau đó chạy offline. Tắt mạng vẫn phân tích được.</p>
+              <span class="tag">wasm · torch</span>
+            </article>
+            <article class="card reveal">
+              <span class="card-num">02</span>
+              <h3>PGN &amp; FEN</h3>
+              <p>Dán ván từ Lichess, Chess.com hay sách cũ. Kéo nhiều ván cùng lúc, engine tự chia hàng đợi.</p>
+              <span class="tag">PGN · FEN</span>
+            </article>
+            <article class="card reveal">
+              <span class="card-num">03</span>
+              <h3>Coach từng nước</h3>
+              <p>Mỗi nước có đánh giá, biểu tượng blunder và một câu giải thích đọc được, không phải thuật ngữ rỗng.</p>
+              <span class="tag">coach · eval</span>
+            </article>
+            <article class="card reveal">
+              <span class="card-num">04</span>
+              <h3>Ba theme bàn cờ</h3>
+              <p>Xanh, nâu, xanh dương. Sáng/tối. Ngôn ngữ Việt, Anh, Pháp. Nhớ lựa chọn của bạn ở lần sau.</p>
+              <span class="tag">theme · i18n</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="analyze" id="analyze">
+        <div class="shell analyze-grid">
+          <div class="analyze-copy">
+            <p class="section-label reveal">03 — Bàn cờ</p>
+            <h2 class="display-vn reveal">Nhìn ván cờ<br /><span class="dim">như Fischer nhìn.</span></h2>
+            <p class="reveal">
+              Bàn cờ, thanh đánh giá, danh sách nước đi và biểu đồ cảm xúc của ván đấu. Không cần mở tab khác,
+              không cần tài khoản, không có quảng cáo bán khóa học.
+            </p>
+            <ul class="checklist reveal">
+              <li>Đánh giá từng nước bằng engine local</li>
+              <li>Nhảy tới nước sai lầm chỉ bằng một cú nhấp</li>
+              <li>Đổi theme, đổi ngôn ngữ, đổi ván — không mất dữ liệu</li>
+            </ul>
+            <a class="btn btn-solid" href="./analyze/index.html">Mở ChessFischer Analysis
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" /></svg>
+            </a>
+          </div>
+
+          <div class="board-mock reveal" aria-hidden="true">
+            <div class="board-mock-top">
+              <span class="mock-dot"></span>
+              <span class="mock-title">ChessFischer — analysis</span>
+              <span class="mock-eval">+0.32</span>
+            </div>
+            <div class="board-mock-body">
+              <div class="mock-board">
+                <span class="pc" style="--x:2;--y:1">♟</span>
+                <span class="pc" style="--x:4;--y:0">♞</span>
+                <span class="pc" style="--x:3;--y:2">♝</span>
+                <span class="pc light" style="--x:5;--y:5">♙</span>
+                <span class="pc light" style="--x:4;--y:4">♘</span>
+                <span class="pc light" style="--x:1;--y:6">♖</span>
+              </div>
+              <div class="mock-side">
+                <div class="mock-coach">
+                  <span class="mock-avatar">♞</span>
+                  <p><strong>e4 là nước sách</strong><br />Cách mở đầu cổ điển, dẫn tới nhiều thế trận tấn công.</p>
+                </div>
+                <div class="mock-moves">
+                  <span>1. e4</span><span>c6</span><span>2. d4</span><span>d5</span>
+                  <span>3. ♞d2</span><span>dxe4</span><span>4. ♞xe4</span><span>♞f6</span>
+                  <span>5. ♞g5</span><span>h6</span><span>6. ♞xf7</span><span>♚xf7</span>
+                </div>
+                <div class="mock-graph"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="dev" id="dev">
+        <div class="shell">
+          <div class="dev-card reveal">
+            <div class="dev-mark">
+              <img src="./assets/logo.png" alt="" />
+            </div>
+            <div class="dev-copy">
+              <p class="section-label">04 — Người giữ bàn</p>
+              <h2 class="display-vn">phatletan793-blip</h2>
+              <p>
+                ChessFischer được viết và giữ bởi <strong>phatletan793-blip</strong>. Mã nguồn mở trên GitHub —
+                fork, mở issue, hoặc gửi một ván cờ bạn cho là không thể phân tích nổi.
+              </p>
+              <a class="btn btn-solid" href="https://github.com/phatletan793-blip" target="_blank" rel="noopener noreferrer">
+                github.com/phatletan793-blip
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" /></svg>
+              </a>
+            </div>
+            <div class="dev-meta">
+              <span>dev</span>
+              <span>github</span>
+              <span>open source</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div class="shell cta-inner">
+          <img class="cta-mark reveal" src="./assets/logo.png" alt="" width="96" height="96" />
+          <h2 class="display-vn reveal">Đặt ván cờ xuống.<br /><span class="accent">Để con cá nói.</span></h2>
+          <p class="reveal">Không upload. Không chờ. Không lời khen giả.</p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-solid btn-lg" href="./analyze/index.html">Bắt đầu phân tích
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" /></svg>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="https://github.com/phatletan793-blip" target="_blank" rel="noopener noreferrer">Xem mã nguồn</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="shell">
+        <div class="footer-top">
+          <a class="brand" href="#top">
+            <img src="./assets/logo.png" alt="" width="36" height="36" />
+            <span class="brand-word">ChessFischer</span>
+          </a>
+          <nav class="footer-links" aria-label="Chân trang">
+            <a href="#engine">Engine</a>
+            <a href="./analyze/index.html">Analysis</a>
+            <a href="https://github.com/phatletan793-blip" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="#top">Lên đầu</a>
+          </nav>
+        </div>
+        <p class="footer-word" aria-hidden="true">CHESSFISCHER</p>
+        <div class="footer-bottom">
+          <span>© <span data-year>2026</span> phatletan793-blip · ChessFischer</span>
+          <span class="footer-quote">“I hate chess.” — Bobby Fischer</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.querySelector('[data-year]').textContent = new Date().getFullYear();
+
+      const nav = document.querySelector('[data-nav]');
+      const onScroll = () => nav.classList.toggle('is-scrolled', window.scrollY > 24);
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+
+      const io = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in');
+            io.unobserve(entry.target);
+          }
+        }
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+      document.querySelectorAll('.reveal').forEach((node) => io.observe(node));
+    </script>
+  </body>
+</html>
