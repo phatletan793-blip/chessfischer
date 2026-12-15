@@ -252,7 +252,7 @@ if (canvas) {
 
     let headLoaded = false;
     new GLTFLoader().load(
-      '../assets/model.glb',
+      './assets/model.glb',
       (gltf) => {
         const root = gltf.scene;
         root.updateMatrixWorld(true);
@@ -300,7 +300,7 @@ if (canvas) {
     const CROWN = { size: 0.52, x: 0.105, y: 0.54, z: -0.285, tiltX: -0.18, tiltZ: -0.08 };
 
     new GLTFLoader().load(
-      '../assets/crown.glb',
+      './assets/crown.glb',
       (gltf) => {
         const crown = gltf.scene;
         crown.updateMatrixWorld(true);
